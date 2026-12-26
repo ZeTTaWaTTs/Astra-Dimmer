@@ -1,6 +1,12 @@
-# AstraDimmer Usermod v0.1
+# AstraDimmer Usermod v0.2
 
 Target: WLED 0.16.1, ESP32 classic.
+
+## Novidades da v0.2
+
+- Controla o brilho do WLED pela tensão recebida (`dimEnabled`, `mvMin`, `mvMax`, `briMin`, `briMax` nas configurações de Usermods).
+- Aceita a sequência reiniciada depois de um timeout.
+- `flags` bit 0 = valor simulado.
 
 ## What this version does
 
@@ -9,7 +15,6 @@ Target: WLED 0.16.1, ESP32 classic.
 - Tracks the sender MAC, voltage, sequence number and packet timeout.
 - Exposes diagnostics in WLED `/json/info` under `u.AstraDimmer`.
 - Persists the communication timeout in WLED configuration.
-- Does **not** change WLED brightness in this first diagnostic version.
 
 ## ESP-NOW packet contract
 
@@ -75,4 +80,3 @@ Look under:
 - The transmitter and receiver must use the same Wi-Fi channel.
 - The receiver consumes only valid AstraDimmer packets; unrelated ESP-NOW packets are left to WLED.
 - This source has not yet been compiled against the exact DOM-WLE-ACLE board environment. Verify the PlatformIO environment and compile before flashing.
-- The brightness-control stage is intentionally not included until packet reception is confirmed.
