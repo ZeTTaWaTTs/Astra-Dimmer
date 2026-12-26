@@ -2,11 +2,11 @@
 
 Target: WLED 0.16.1, ESP32 classic.
 
-## Novidades da v0.2
+## What's new in v0.2
 
-- Controla o brilho do WLED pela tensão recebida (`dimEnabled`, `mvMin`, `mvMax`, `briMin`, `briMax` nas configurações de Usermods).
-- Aceita a sequência reiniciada depois de um timeout.
-- `flags` bit 0 = valor simulado.
+- Controls WLED brightness from the received voltage (`dimEnabled`, `mvMin`, `mvMax`, `briMin`, `briMax` in the Usermod settings).
+- Accepts a restarted sequence counter after a timeout.
+- `flags` bit 0 = simulated value.
 
 ## What this version does
 
