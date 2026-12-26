@@ -1,0 +1,9 @@
+{
+  "name": "AstraDimmer",
+  "version": "0.1.0",
+  "description": "ESP-NOW receiver and diagnostics Usermod for WLED 0.16.1",
+  "keywords": ["wled", "usermod", "esp-now", "astradimmer"],
+  "build": {
+    "libArchive": false
+  }
+}
